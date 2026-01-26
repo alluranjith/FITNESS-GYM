@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css.css">
+    <script src="./javascript.js"></script>
+    <style>
+       
+
+        
+        .hero {
+            background-color:  rgba(10, 6, 35, 0.93);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.7);
+            background-image: url('./assets/img/gym1.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+        .products {
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            
+            
+        }
+        .products h2 {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .product {
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-align: center;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.7);
+            display: grid;
+            place-content: center;
+            place-items: center;
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        footer {
+            background-color:  rgba(10, 6, 35, 0.93);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        .shopnow {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 1rem;
+            background-color: #faf8f8;
+            color: white;
+            text-decoration: none;
+            border-radius: 1rem;
+            box-shadow: 0 10px 20px rgba(2, 200, 250, 0.5);
+            color: rgb(10, 6, 35);
+            font-weight: bold;
+        }
+
+        .shopnow:hover {
+            background-color: aqua;
+            color: black;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(2, 200, 250, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+      <div class="nav__logo">
+        <a href="#">
+          <img src="assets/logo-white.png" alt="logo" class="logo-white" />
+        </a>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        
+        <li ><a href="./index.html" class="hide">Home </a></li>
+        <li ><a href="./service.html" class="hide">Services </a></li>
+        <li ><a href="./testimonials.html" class="hide">Testimonials </a></li>
+        <li ><a href="./store.html" class="hide">Store </a></li>
+        
+        <li ><a href="./bmi.html" class="hide">BMI </a></li>
+        
+        <li  id="menu-button"onclick="showSidebar()" ><svg class="menu-button" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></li>
+
+        
+      </ul>
+      
+      <ul class="sidebar" >
+        <li onclick="closeSidebar()"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></li>
+        <li><a href="./index.html">Home </a></li>
+        <li><a href="./service.html">Services </a></li>
+        <li><a href="./testimonials.html">Testimonials </a></li>
+        <li><a href="./store.html">Store </a></li>
+        
+        <li><a href="./bmi.html">BMI </a></li>
+        <li>
+        <a class="login">Login</a>
+        </li>
+      </ul>
+      
+
+    </nav>
+    <main>
+        <section class="hero" style="margin-top: 7rem;">
+            <h1>Gear Up for Your Best Workout!</h1>
+            <p>Find the best equipment, apparel, and supplements to smash your fitness goals.</p>
+            <a href="#" class="shopnow">Shop Now</a>
+        </section>
+
+        <section class="products">
+            <h2>Eatable Products</h2>
+            <div class="product">
+                <img src="./assets/img/energybar.webp" alt="Energy Bars">
+
+                <h3>Organic Energy Bars</h3>
+                <p>$2.50 each</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+
+            <div class="product">
+                <img src="./assets/img/proteinbites.jpeg" alt="Protein Bites">
+                
+                <h3>High-Protein Bites</h3>
+                <p>$15.00 per pack</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+                
+            </div>
+            <div class="product">
+                <img src="./assets/img/energybar.webp" alt="Energy Bars">
+                <h3>Organic Energy Bars</h3>
+                <p>$2.50 each</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2>Gym Equipment</h2>
+            <div class="product">
+                <img src="./assets/img/g3.jpg" alt="Dumbbells">
+                <h3>Adjustable Dumbbells</h3>
+                <p>$120.00</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+            <div class="product">
+                <img src="./assets/img/g3.jpg" alt="Dumbbells">
+                <h3>Adjustable Dumbbells</h3>
+                <p>$120.00</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+
+            <div class="product">
+                <img src="./assets/img/yogamat.jpeg" alt="Yoga Mat">
+                <h3>Premium Yoga Mat</h3>
+                <p>$45.00</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2>Milk Shakes</h2>
+            <div class="product">
+                <img src="./assets/img/proteinpowder.webp" alt="Whey Protein Powder">
+                <h3>Whey Protein Powder</h3>
+                <p>$60.00</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+
+            <div class="product">
+                <img src="./assets/img/flavouredsyrups.jpeg" alt="Flavored Syrups">
+                <h3>Sugar-Free Flavoring Syrups</h3>
+                <p>$10.00</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+
+            <div class="product">
+                <img src="./assets/img/flavouredsyrups.jpeg" alt="Flavored Syrups">
+                <h3>Sugar-Free Flavoring Syrups</h3>
+                <p>$10.00</p>
+                <a href="#" style="background-color: #555; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Add to Cart</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Fitness Point Store. All rights reserved.</p>
+    </footer>
+
+
+</body>
+
+</html>
+
+
+
+

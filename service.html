@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Serices</title>
+
+    <link rel="stylesheet" href="./css.css">
+    <script src="./javascript.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <style>
+        .services-container {
+            margin-top: 5rem;
+            display: flex;
+            flex-wrap: wrap;
+            
+        }
+
+        .services-item {
+            border-radius: 1rem;
+            padding: 1rem;
+            margin: 15px;
+            width: 45%;
+            background-color: rgba(0, 0, 0, 0.1);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.7);
+            flex-grow: 1;
+            
+        }
+
+        @media screen and (max-width: 768px) {
+            .services-container {
+                flex-wrap: wrap;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .services-item {
+                width: 90%;
+            }
+            
+        }
+
+        .services-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: rgba(10, 6, 35, 1);
+            font-size:  2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+
+        }
+        
+
+        .services-tips {
+            display: block;
+            line-height: 2rem;
+            list-style-type: none;
+        }
+
+        li {
+            margin-left: 1rem;
+        }
+
+        
+
+
+
+        .join {
+            font-weight: bold;
+            justify-content: center;
+            margin-left: 1rem;
+            padding: 0.6rem 1.5rem;
+            background-color: rgba(10, 6, 35, 1);
+            color: white;
+            border: none;
+            border-radius: 1rem;
+            cursor: pointer;
+        }
+
+        .join:hover {
+            background-color: rgb(0, 255, 255);
+            color: #F2F2F0;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(10, 6, 35, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+   <nav>
+      <div class="nav__logo">
+        <a href="#">
+          <img src="assets/logo-white.png" alt="logo" class="logo-white" />
+        </a>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        
+        <li ><a href="./index.html" class="hide">Home </a></li>
+        <li ><a href="./service.html" class="hide">Services </a></li>
+        <li ><a href="./testimonials.html" class="hide">Testimonials </a></li>
+        <li ><a href="./store.html" class="hide">Store </a></li>
+        <li ><a href="./bmi.html" class="hide">BMI </a></li>
+        
+        <li  id="menu-button"onclick="showSidebar()" ><svg class="menu-button" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></li>
+
+       
+
+      </ul>
+      
+      <ul class="sidebar" >
+        <li onclick="closeSidebar()"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></li>
+        <li><a href="./index.html">Home </a></li>
+        <li><a href="./service.html">Services </a></li>
+        <li><a href="./testimonials.html">Testimonials </a></li>
+        <li><a href="./store.html">Store </a></li>
+        
+        <li><a href="./bmi.html">BMI </a></li>
+        <li>
+        <a class="login">Login</a>
+        </li>
+      </ul>
+      
+
+    </nav>
+    <div class="services-container">
+
+        <div class="services-item" id="Fitness-Training">
+            <h3 class="services-heading">Fitness Training <button class="join">Join</button></h3>
+
+            <p>Your Goals, Your Plan...</p>
+            <ul class="services-tips">
+                <li>Customized for You</li>
+                <li>Expert Guidance</li>
+                <li>Accountability & Motivation</li>
+            </ul>
+        </div>
+
+        <div class="services-item" id="Nutrition-Guidance">
+            <h3 class="services-heading">Nutrition Guidance <button class="join">Join</button></h3>
+
+            <p>Proper nutrition is the foundation...</p>
+            <ul class="services-tips">
+                <li>Hydrate, Hydrate, Hydrate.</li>
+                <li>Focus on Whole Foods.</li>
+                <li>Protein is Your Best Friend.</li>
+            </ul>
+        </div>
+        <div class="services-item" id="Wellness-Programs">
+            <h3 class="services-heading">Wellness-Programs <button class="join">Join</button></h3>
+            <p>Your Path to a Balanced Life...</p>
+            <ul class="services-tips">
+                <li>Mindfulness & Meditation.</li>
+                <li>Yoga & Mobility.</li>
+                <li>Stress Management Workshops.</li>
+            </ul>
+        </div>
+
+        <div class="services-item" id="Group-Classes">
+            <h3 class="services-heading">Group Classes <button class="join">Join</button></h1>
+                <p> Find Your Motivation in Community...</p>
+                <ul class="services-tips">
+                    <li>Vibrant & Motivating Atmosphere.</li>
+                    <li>Expert-Led Workouts for All Levels.</li>
+                    <li>Endless Variety to Keep You Engaged.</li>
+                </ul>
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    
+    <style>
+        
+        
+        .form-container {
+            
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            border-radius: 1rem;
+            box-shadow: 0 10px 18px rgba(0, 0, 0, 1);
+            width: 300px;
+            color: white;
+        }
+
+        @media screen and (max-width: 372px) {
+            .form-container {
+                width: 80%;
+            }
+            
+        }
+        .close-btn{
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .form-container label {
+            font-size: large;
+            display: block;
+            margin-bottom: 1rem;
+        }
+        .form-container input[type="text"],
+        .form-container input[type="password"] {
+            width: 96%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .form-container button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;     
+            cursor: pointer;
+        }
+        .error-message{
+            display: flex;
+            justify-content: space-between;
+            margin: 1.5rem 0rem;
+        }
+        .form-container button:hover {
+            background-color: #45a049;
+        }   
+
+    </style>
+</head>
+
+<body>
+    
+        <div class="form-container">
+            <span class="close-btn" onclick="closeLoginForm()">&times;</span>
+            <h2>Login</h2>
+            <form class="login-form">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <div class="error-message" id="error-message">
+                    <label for="remember">
+                        <input type="checkbox" class="form-checkbox">
+                        Remember me
+                    </label>
+                
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+</body>
+
+</html>
